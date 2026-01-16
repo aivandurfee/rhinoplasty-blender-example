@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)https://research-digitized-rhinoplasty.github.io/3D-face-morph/ -->
+<html lang="en-US"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+            
+            <!-- Begin Jekyll SEO tag v2.8.0 -->
+            <title>3D Model Morphing and Generation | 3D-face-morph</title>
+            <meta name="generator" content="Jekyll v3.9.2">
+                <meta property="og:title" content="3D Model Morphing and Generation">
+                    <meta property="og:locale" content="en_US">
+                        <meta name="description" content="Programmatically morph 3D models of faces">
+                            <meta property="og:description" content="Programmatically morph 3D models of faces">
+                                <link rel="canonical" href="https://research-digitized-rhinoplasty.github.io/3D-face-morph/">
+                                    <meta property="og:url" content="https://research-digitized-rhinoplasty.github.io/3D-face-morph/">
+                                        <meta property="og:site_name" content="3D-face-morph">
+                                            <meta property="og:type" content="website">
+                                                <meta name="twitter:card" content="summary">
+                                                    <meta property="twitter:title" content="3D Model Morphing and Generation">
+                                                        <script type="application/ld+json">
+                                                            {"@context":"https://schema.org","@type":"WebSite","description":"Programmatically morph 3D models of faces","headline":"3D Model Morphing and Generation","name":"3D-face-morph","url":"https://research-digitized-rhinoplasty.github.io/3D-face-morph/"}</script>
+                                                        <!-- End Jekyll SEO tag -->
+                                                        
+                                                        <style class="anchorjs"></style><link rel="stylesheet" href="./style.css">
+                                                            <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+                                                            
+                                                            <!-- Setup Google Analytics -->
+                                                            
+                                                            
+                                                            
+                                                            <!-- You can set your favicon here -->
+                                                            <!-- link rel="shortcut icon" type="image/x-icon" href="/3D-face-morph/favicon.ico" -->
+                                                            
+                                                            <!-- end custom head snippets -->
+                                                            
+                                                        </head>
+    <body data-new-gr-c-s-check-loaded="14.1088.0" data-gr-ext-installed="">
+        <div class="container-lg px-3 my-5 markdown-body">
+            
+            <h1><a href="https://research-digitized-rhinoplasty.github.io/3D-face-morph/">3D-face-morph</a></h1>
+            <h1 id="3d-landmark-detection-benchmark">Benchmark Your 3D Landmark Detection Approach</h1>
+            
+            <p>You can get your mae score for your solution and then submit your score to be displayed on this page. 
+                To prepare your results, please download and use this test dataset. [PLACE the TEST DATASET]</p>
+            
+            <br>
+            <h3>Get your score:</h3>
+        <p>
+        Your submission needs to be in a csv format and have a format similar to this <a href="sample-benchmark.csv">sample csv file.</a>
+        <br>
+        After you put your results in a csv file, you can upload it here: <input type="file" id="myFile">
+            <br>
+            Your <b>mae</b> score will be displayed here: <span id="MAE"></span>
+            </p>
+        <script src="mae.js"></script>
+
+            <br>
+            <h3>Submit your score:</h3>
+                    <p>
+If you would like to submit your score to be displayed on the list, please enter the following and then submit: <br>
+    <input type="text" id="name" name="name" placeholder = "Team or individual name"><br>
+    <input type="text" id="url" name="url" placeholder = "Your website"><br>
+    <input type="text" id="desc" name="desc" placeholder = "Description"><br>
+    <button onclick="submitScore()">Submit Your Score</button>
+            </p>
+
+            <br>
+            <h3>Previous Submissions</h3>
+<style>
+table, th, td {
+  border:1px solid black;
+}
+</style>
+<table style="width:100%">
+  <tr>
+    <td><b>Date</b></td>
+    <td><b>Name</b></td>
+    <td><b>URL</b></td>
+    <td><b>Score</b></td>
+    <td><b>Description</b></td>
+  </tr>
+    <tr>
+    <td>Dec 4th, 2022</td>
+    <td>John Doe</td>
+    <td>www.example.com</td>
+    <td>11.33</td>
+    <td>Solution using GANs</td>
+  </tr>
+</table>
+    </body>
+    </html>

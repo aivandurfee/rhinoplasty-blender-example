@@ -1,0 +1,23 @@
+{
+  "OriginalJSONFile": "female-26.JSON",
+  "ModificationFiles": [
+    {
+      "OriginalJSONFile": "female-26.JSON",
+      "OriginalOBJFile": "female-26.obj",
+      "threeDModel": "female-26",
+      "TargetOBJFile": "female-26-output.obj",
+      "TargetJSONFile": "female-26-output.json",
+      "FallOffType": "SMOOTH",
+      "Modifications": [
+        {
+          "Feature-abbrv": "prn",
+          "TransformationType": "Translation",
+          "InfluenceRadius": 20,
+          "Delta-Magnitude-X": 1,
+          "Delta-Magnitude-Y": 0,
+          "Delta-Magnitude-Z": 0
+        }
+      ]
+    }
+  ]
+}

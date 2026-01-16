@@ -1,0 +1,25 @@
+{
+  "OriginalJSONFile": "female-26.JSON",
+  "ModificationFiles": [
+    {
+      "Model Name": "female-26",
+      "Modifications": [
+        {
+          "Landmark Abbreviation": "prn",
+          "Is Dual Landmark": "No",
+          "Transformation Type": "translation",
+          "Falloff Type": "smooth",
+          "Influence Radius": 20,
+          "Num Modifications": 3,
+          "Dual Landmark Abbreviation": "",
+          "Start X": -2,
+          "Start Y": 0,
+          "Start Z": 0,
+          "Change X": 1,
+          "Change Y": 0,
+          "Change Z": 0
+        }
+      ]
+    }
+  ]
+}
